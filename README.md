@@ -1,0 +1,1 @@
+# woocommerce-devloopera-8427
